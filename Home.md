@@ -1,0 +1,1 @@
+Welcome to the MACHINA wiki! This wiki will contain information about using our API and events for mod add-ons. If a part of the API does not have an entry here, then most likely it has a javadoc explaining it.
